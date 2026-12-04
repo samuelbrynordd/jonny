@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aegon Brynord – Java Full-Stack Developer & AI Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FFF9EB;--sage:#9FB2AC;--blood:#5D0D18;--wine:#561C24;--wine2:#6D2932;--tan:#C7B7A3;--sand:#E8D8C4;--soil:#462E24;--sky:#A4BCD4;--deep:#490B0C;--yel:#F3E5C2;--java:#1D120E;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost","Helvetica Neue",Arial,sans-serif;--e:cubic-bezier(.2,.7,.2,1);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-family:var(--sans);background:var(--cream);color:var(--wine);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+section{min-height:100vh;position:relative;scroll-snap-align:start;overflow:hidden;padding:clamp(5.5rem,11vh,7rem) clamp(1.25rem,6vw,6rem)}
+a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+nav{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);left:50%;translate:-50% 0;z-index:50;display:flex;gap:.2rem;padding:.3rem;background:rgb(232 216 196/.88);backdrop-filter:blur(8px);border-radius:99px;box-shadow:0 6px 20px rgb(29 18 14/.22)}
+nav a{color:var(--wine);text-decoration:none;font-size:.85rem;padding:.45rem .9rem;border-radius:99px;transition:background .4s,color .4s}
+nav a.on,nav a:hover{background:var(--wine);color:var(--sand)}
+.rv{opacity:0;translate:0 36px;transition:opacity 1s var(--e) var(--d,0s),translate 1s var(--e) var(--d,0s),transform .55s cubic-bezier(.2,.9,.25,1.2),box-shadow .55s}
+.rv.in{opacity:1;translate:0 0}
+.btn{display:inline-block;margin-top:2rem;padding:.95rem 2.2rem;border-radius:99px;background:var(--blood);color:var(--cream);text-decoration:none;font-weight:500;letter-spacing:.03em;box-shadow:0 8px 20px rgb(93 13 24/.3)}
+.btn:hover{transform:translateY(-5px);box-shadow:0 14px 26px rgb(93 13 24/.35)}
+/* home */
+#home{display:flex;align-items:center}
+.blobs{position:absolute;inset:-6%;width:112%;height:112%}
+.blobs path,.blobs ellipse{animation:fl 13s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.blobs .b2{animation-duration:17s;animation-delay:-5s}.blobs .d{animation-duration:9s}
+@keyframes fl{to{transform:translate(16px,-20px) rotate(1.4deg)}}
+.hero{position:relative;z-index:2;max-width:640px}
+h1{font-family:var(--serif);font-weight:500;font-style:italic;font-size:clamp(2.8rem,7.5vw,5.6rem);line-height:.98;letter-spacing:-.01em;color:var(--blood)}
+.role{font-size:clamp(1.05rem,2.2vw,1.45rem);color:var(--wine2);margin:1.4rem 0 1rem;font-weight:500}
+.intro{max-width:31rem;line-height:1.7;color:var(--wine);font-size:1.05rem}
+.cue{position:absolute;left:50%;bottom:1.6rem;translate:-50% 0;z-index:2;width:2px;height:48px;background:var(--wine);transform-origin:top;animation:cue 2.2s var(--e) infinite}
+@keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+/* skills */
+#skills{background:linear-gradient(180deg,var(--sand) 0%,var(--tan) 24%,var(--wine2) 62%,var(--wine) 100%);padding-bottom:7rem}
+h2{font-family:var(--serif);font-weight:500;font-style:italic;letter-spacing:-.01em}
+.sh{font-size:clamp(2.4rem,5.5vw,3.8rem);text-align:center;color:var(--wine);margin-bottom:3rem}
+.stack{max-width:780px;margin:0 auto}
+.pill{position:relative;border-radius:999px;padding:1.5rem clamp(2rem,6vw,4.5rem) 3.4rem;margin-top:-2.3rem;min-height:9.5rem;box-shadow:0 10px 24px rgb(29 18 14/.3)}
+.pill:first-child{margin-top:0}
+.pill:hover{transform:translateY(-18px) scale(1.02);z-index:10;box-shadow:0 22px 38px rgb(29 18 14/.4)}
+.pill h3{font-family:var(--serif);font-weight:600;font-size:1.5rem}
+.pill ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem .5rem;margin-top:.7rem}
+.pill li{font-size:.9rem;padding:.22rem .8rem;border:1px solid currentColor;border-radius:99px}
+.c1{background:var(--wine);color:var(--sand)}.c2{background:var(--wine2);color:var(--sand)}.c3{background:var(--tan);color:var(--wine)}.c4{background:var(--sand);color:var(--wine)}
+/* projects */
+#projects{background:var(--tan);padding-left:0;padding-right:0;padding-bottom:0;display:flex;flex-direction:column}
+.ph{padding:0 clamp(1.25rem,6vw,6rem);margin-bottom:4.5rem}
+.ph h2{font-size:clamp(2.6rem,7vw,5rem);line-height:1;color:var(--java)}
+.ph p{font-size:1rem;color:var(--soil);margin:.8rem 0 0 clamp(0rem,32vw,22rem)}
+.fs{margin-top:auto}
+.f{position:relative;margin-top:2.3rem;min-height:4.4rem;padding:.9rem clamp(1.25rem,6vw,6rem);display:flex;align-items:flex-end;font-size:.95rem;box-shadow:0 -6px 14px rgb(29 18 14/.18)}
+.f:hover{transform:translateY(-1.2rem) scale(1.02);z-index:5;box-shadow:0 -10px 26px rgb(29 18 14/.35)}
+.f .t{position:absolute;left:var(--x);bottom:100%;width:min(46%,22rem);height:2.3rem;display:grid;place-items:center;background:inherit;clip-path:polygon(0 100%,5% 14%,8% 0,92% 0,95% 14%,100% 100%);letter-spacing:.06em}
+.f1{background:var(--soil);color:var(--sand);--x:12%}.f2{background:var(--sky);color:var(--java);--x:46%}.f3{background:var(--deep);color:var(--sand);--x:30%}.f4{background:var(--yel);color:var(--java);--x:54%}.f5{background:var(--java);color:var(--sand);--x:22%;min-height:18vh}
+/* contact */
+#contact{background:var(--blood);color:var(--cream);display:flex;flex-direction:column;justify-content:center}
+.cb{position:absolute;inset:-6%;width:112%;height:112%}
+.cb path,.cb ellipse{animation:fl 15s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.cc{position:relative;z-index:2;max-width:640px}
+.big{font-size:clamp(2.8rem,7.5vw,5.6rem);line-height:1}
+.lead{margin:1.2rem 0 2.2rem;max-width:26rem;line-height:1.6;color:var(--sand)}
+.cards{display:grid;gap:1rem;max-width:30rem}
+.card{display:block;text-decoration:none;border-radius:999px;padding:1.1rem 2.2rem;box-shadow:0 10px 24px rgb(29 18 14/.3)}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 32px rgb(29 18 14/.4)}
+.card small{display:block;font-size:.85rem;opacity:.8}
+.card b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(1.15rem,4.6vw,1.7rem);overflow-wrap:anywhere}
+.card.a{background:var(--sand);color:var(--wine)}.card.b{background:var(--tan);color:var(--wine)}
+.btn2{background:var(--sage);color:var(--java);box-shadow:0 8px 20px rgb(29 18 14/.35)}
+.foot{position:relative;z-index:2;margin-top:3rem;font-size:.85rem;color:var(--tan)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}.rv{opacity:1;translate:0 0;transition:none}}
+</style></head><body>
+<nav aria-label="Pages"><a href="#home">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+
+<section id="home">
+<svg class="blobs" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g class="px" data-k=".06"><path fill="#9FB2AC" d="M1100 0C1050 80 960 90 900 150C840 210 880 270 800 320C720 370 700 330 600 400C520 460 560 520 430 560C330 590 300 640 200 660C120 676 60 640 0 700L0 960L1500 960L1500 0Z"/><ellipse class="d" cx="380" cy="640" rx="16" ry="24" fill="#FFF9EB"/></g>
+<g class="px" data-k=".14"><path class="b2" fill="#5D0D18" d="M1500 340C1380 380 1330 330 1290 400C1250 470 1300 520 1220 560C1140 600 1100 560 1020 640C940 720 980 780 880 820C800 850 740 840 700 960L1500 960Z"/><ellipse class="d" cx="1150" cy="430" rx="18" ry="26" fill="#5D0D18"/></g>
+</svg>
+<div class="hero">
+<h1 class="rv" style="--d:.1s">Aegon Brynord</h1>
+<p class="role rv" style="--d:.35s">Java Full-Stack Developer and AI Engineer</p>
+<p class="intro rv" style="--d:.55s">I’m egoistic about learning and building. As a Full Stack Developer, I learned to do things the hard way, embraced AI to stay ahead of the curve, and turned both into a habit of shipping things that actually work.</p>
+<a class="btn rv" style="--d:.75s" href="#contact">Contact me</a>
+</div>
+<span class="cue" aria-hidden="true"></span>
+</section>
+
+<section id="skills">
+<h2 class="sh rv">Skills</h2>
+<div class="stack">
+<div class="pill c1 rv"><h3>Languages</h3><ul><li>Java</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li></ul></div>
+<div class="pill c2 rv"><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>React</li><li>Next.js</li><li>Tailwind</li></ul></div>
+<div class="pill c3 rv"><h3>Backend</h3><ul><li>Spring Boot</li><li>Node.js</li><li>Express</li><li>FastAPI</li><li>REST APIs</li></ul></div>
+<div class="pill c4 rv"><h3>Databases</h3><ul><li>PostgreSQL</li><li>MongoDB</li></ul></div>
+<div class="pill c3 rv"><h3>AI Engineering</h3><ul><li>LLMs</li><li>Embeddings</li><li>RAG</li><li>LangChain</li><li>LangGraph</li></ul></div>
+<div class="pill c4 rv"><h3>Tools</h3><ul><li>Git</li><li>GitHub</li><li>Docker</li><li>Postman</li></ul></div>
+<div class="pill c3 rv"><h3>Cloud and Deployment</h3><ul><li>AWS</li><li>Vercel</li><li>Render</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="ph"><h2 class="rv">Projects</h2><p class="rv" style="--d:.2s">Selected work, added soon</p></div>
+<div class="fs">
+<div class="f f1 rv"><span class="t">RAG system</span>Details coming soon</div>
+<div class="f f2 rv" style="--d:.1s"><span class="t">Project two</span>Title and details coming soon</div>
+<div class="f f3 rv" style="--d:.2s"><span class="t">Project three</span>Title and details coming soon</div>
+<div class="f f4 rv" style="--d:.3s"><span class="t">Project four</span>Title and details coming soon</div>
+<div class="f f5 rv" style="--d:.4s"><span class="t">Project five</span>Title and details coming soon</div>
+</div>
+</section>
+
+<section id="contact">
+<svg class="cb" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g class="px" data-k=".05"><path fill="#561C24" d="M1500 200C1330 240 1290 330 1200 380C1100 436 1010 400 940 470C870 540 920 640 820 700C740 750 660 730 600 800C560 845 500 860 470 960L1500 960Z"/></g>
+<g class="px" data-k=".12"><path fill="#490B0C" d="M1500 520C1370 540 1330 600 1260 630C1190 660 1120 640 1070 700C1030 750 1040 830 980 960L1500 960Z"/><ellipse cx="1180" cy="330" rx="16" ry="24" fill="#9FB2AC"/><ellipse cx="860" cy="610" rx="12" ry="18" fill="#9FB2AC"/></g>
+</svg>
+<div class="cc">
+<h2 class="big rv">Let’s work together</h2>
+<p class="lead rv" style="--d:.2s">Open to internships and full-stack or AI projects. Send a message and I’ll get back to you.</p>
+<div class="cards">
+<a class="card a rv" style="--d:.3s" href="mailto:aegonbrynord@gmail.com"><small>Email</small><b>aegonbrynord@gmail.com</b></a>
+</div>
+<a class="btn btn2 rv" style="--d:.5s" href="mailto:aegonbrynord@gmail.com?subject=Hello%20Aegon">Contact us</a>
+</div>
+<p class="foot">© 2026 Aegon Brynord</p>
+</section>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll('nav a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{threshold:.5});
+document.querySelectorAll('section').forEach(s=>so.observe(s));
+const px=[...document.querySelectorAll('.px')];let t=false;
+addEventListener('scroll',()=>{if(t)return;t=true;requestAnimationFrame(()=>{px.forEach(g=>{const r=g.ownerSVGElement.parentElement.getBoundingClientRect();g.style.transform='translateY('+(-r.top*g.dataset.k)+'px)'});t=false})},{passive:true});
+</script>
+</body></html>
